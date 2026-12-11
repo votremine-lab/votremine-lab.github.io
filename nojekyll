@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.votremine_lab.twa",
+        "sha256_cert_fingerprints": ["D9:A0:A6:6E:43:1B:E7:8C:9D:B8:31:A9:E7:C2:17:09:11:D8:12:80:F1:87:6A:62:D5:55:DE:FB:42:C3:62:C1"]
+      }
+    }]
